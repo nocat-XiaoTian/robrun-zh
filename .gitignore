@@ -1,0 +1,20 @@
+# 游戏原始资源：版权归 Kefir Studio，且每个人都能从自己的游戏目录重新导出
+src/
+
+# 安装备份：含游戏原始文件，只在本机有意义
+backup/
+
+# 构建输出：含改写的 catalog 与字体图集，通过 Releases 分发，不进仓库
+out/
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store

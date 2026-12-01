@@ -1,0 +1,300 @@
+﻿# 翻译词典：原文<TAB>译文
+# 规则：只做整句精确匹配，不做词序拼接——避免出现半中半英的残句
+# 含富文本标签 <color=...> 或占位符 {0} 的条目，标签与占位符必须原样保留
+# 有歧义时保留英文原文（例如纯数字、缩写）
+
+# ---------- 画面设置 ----------
+Minimum Quality	最低画质
+Medium Quality	中等画质
+Maximum Quality	最高画质
+Low Quality	低画质
+High Quality	高画质
+Water	水面
+Water Quality	水面质量
+Every Frame	每帧
+Every 2nd Frame	隔帧
+VSync	垂直同步
+Settings	设置
+Hold to Sprint	长按冲刺
+Master Volume	主音量
+Two Bones	双骨骼
+Four Bones	四骨骼
+Skinning	骨骼蒙皮
+ADS Sensitivity	瞄准灵敏度
+General Sensitivity	常规灵敏度
+Environment Reflections	环境反射
+Screen Resolution	屏幕分辨率
+Maximum	最高
+Medium	中等
+Low	低
+High	高
+Object Visibility Distance	物体可见距离
+Render Resolution	渲染分辨率
+Custom	自定义
+Post-processing	后处理
+Motion Blur	动态模糊
+Level of Detail	细节层级
+Helicopter Controls	直升机操作
+Basic	基础
+Alternative	替代
+Grass Draw Distance	草地绘制距离
+Disabled	已禁用
+Grass	草地
+Graphics	画面
+Graphics Quality	画面质量
+Fullscreen	全屏
+Unlimited	无限制
+Frame Rate	帧率
+Depth of Field	景深
+Hold to Crouch	长按蹲下
+Additional Light Shadows	附加光源阴影
+Shadows	阴影
+Eye Adaptation	眼睛适应
+Anti-aliasing	抗锯齿
+Hold to Aim	长按瞄准
+Additional Light	附加光源
+Empty	空
+LOD Crossfade	LOD 淡入淡出
+Interface Window Blur	界面窗口模糊
+Play Audio When not in Focus	失去焦点时继续播放声音
+Texture Quality	贴图质量
+Render All	全部渲染
+Grass Quality	草地质量
+Shadow Quality	阴影质量
+
+# ---------- 性能浮层 ----------
+Frame Rate (FPS)	帧率（FPS）
+FPS: {0}	FPS：{0}
+Displays the frame rate (FPS)	显示帧率（FPS）
+Network Latency (PING)	网络延迟（PING）
+PING: {0}MS	PING：{0} 毫秒
+Displays network latency (PING)	显示网络延迟（PING）
+Packet Loss (LOSS)	丢包率（LOSS）
+LOSS: {0}%	LOSS：{0}%
+Displays the number of packets lost (LOSS)	显示丢包数量（LOSS）
+Network Statistics	网络统计
+Displays network statistics	显示网络统计信息
+Network Graph	网络图表
+Displays network metrics	显示网络指标
+Display performance metrics	显示性能指标
+Select which performance metrics will be displayed on the screen	选择在屏幕上显示哪些性能指标
+
+# ---------- 通用与其他 ----------
+Language	语言
+Select the in-game text language	选择游戏内文字语言
+Starting Tips	新手提示
+Enable/disable the display of starting tips	开启/关闭新手提示
+Property Presentation	地产展示
+Enable/disable presentation of new properties	开启/关闭新地产的展示
+Sound	声音
+Controls	操作
+Social	社交
+Other	其他
+Support	支持
+Minimum	最低
+Ultra	极致
+Warning	警告
+Terms of Use and Privacy Policy	使用条款与隐私政策
+This feature is currently unavailable.	此功能当前不可用。
+Return to the main menu to apply the settings.	返回主菜单以应用设置。
+Exit to Menu Required	需要退出到菜单
+
+# ---------- 操作按键 ----------
+Movement	移动
+Move Forward	前进
+Move Backward	后退
+Move Left	左移
+Move Right	右移
+Jump	跳跃
+Attack/Shoot	攻击/射击
+Aim	瞄准
+Aim Mode	瞄准模式
+Reload	换弹
+Weapon Slot 1	武器槽 1
+Weapon Slot 2	武器槽 2
+Quick Slot 1	快捷栏 1
+Quick Slot 2	快捷栏 2
+Quick Slot 3	快捷栏 3
+Quick Slot 4	快捷栏 4
+Holster Weapon	收起武器
+Melee Attack	近战攻击
+Command to Surrender/Raise Hands	投降/举手下令
+Activate Bollards	启动防撞柱
+Mask Up	戴上面具
+Drop Cargo	丢弃货物
+Battle	战斗
+Vehicle: Car	载具：汽车
+Accelerate	加速
+Reverse	倒车
+Turn Left	左转
+Turn Right	右转
+Handbrake	手刹
+Car Horn	鸣笛
+Police Siren	警笛
+Switch Radio	切换电台
+Vehicle: Helicopter	载具：直升机
+Vehicle: Helicopter (Alternative)	载具：直升机（替代）
+Thrust Up	上升
+Thrust Down	下降
+Roll Left	左翻滚
+Roll Right	右翻滚
+Yaw Left	左偏航
+Yaw Right	右偏航
+Pitch Forward	前倾
+Pitch Backward	后仰
+Pitch Forward (Alternative)	前倾（替代）
+Crouch	蹲下
+Sprint	冲刺
+Confirm Action	确认操作
+Cancel Action/Return	取消/返回
+Open Inventory	打开背包
+Split Items	拆分物品
+Open Map	打开地图
+Zoom	缩放
+Side Menu	侧边菜单
+Open Chat	打开聊天
+Open Codex	打开图鉴
+Change Shoulder	换肩
+Go to Party Window	转到队伍窗口
+Go to Clan Window	转到帮派窗口
+Go To Conflict Window	转到冲突窗口
+Quick Mark	快速标记
+Open Emotes Wheel	打开表情轮盘
+Emote 1	表情 1
+Emote 2	表情 2
+Emote 3	表情 3
+Emote 4	表情 4
+Emote 5	表情 5
+Emote 6	表情 6
+Change Key	更改按键
+Press a new key, or press {0} to cancel	按下新按键，或按 {0} 取消
+This key has already been assigned to {0}. Reset?	该按键已分配给 {0}，是否重置？
+Choose Next Slot	选择下一个槽位
+Choose Previous Slot	选择上一个槽位
+Interactions	交互
+Interact/Take/Use	交互/拾取/使用
+Increase Thrust	增加推力
+Decrease Thrust	减少推力
+Free Camera	自由视角
+Buff Window	状态窗口
+Place Marker	放置标记
+Conflict/Conflict Participants	冲突/冲突参与者
+Open Mail	打开邮件
+Open Shipments	打开货运
+Quick Delete Items	快速删除物品
+Quick Hover-Transfer Items	悬停快速转移物品
+Quick Click-Transfer Items	单击快速转移物品
+Переключить раздел чата вперед	切换到下一个聊天频道
+Переключить раздел чата назад	切换到上一个聊天频道
+
+# ---------- 设置项说明（tooltip）----------
+Automatically closes the information window when dragging or zooming the map.	拖动或缩放地图时自动关闭信息窗口。
+Close Info Windows Upon Map Camera Movement	地图镜头移动时关闭信息窗口
+Adjusts the distance at which grass is rendered	调整草地的渲染距离
+Enables blurring of interface windows	开启界面窗口模糊
+Adjusts the draw distance	调整绘制距离
+Enables smooth LOD transition	开启平滑的 LOD 过渡
+Adjusts the level of detail of the environment	调整环境的细节层级
+Selects the texture quality level	选择贴图质量等级
+Enables shadows from additional light sources	开启附加光源的阴影
+Enables additional light sources	开启附加光源
+Enables eye adaptation	开启眼睛适应
+Enables environment reflections	开启环境反射
+Creates natural shadows	生成自然阴影
+Enables depth of field	开启景深
+Enables motion blur	开启动态模糊
+Expands the range of brightness and colors	扩展亮度与色彩范围
+Enables post-processing	开启后处理
+Overall graphics quality	整体画面质量
+Anti-aliasing settings	抗锯齿设置
+Vertical synchronization settings	垂直同步设置
+Sets the maximum FPS	设置最高帧率
+Adjusts the render scale	调整渲染比例
+Sets the screen resolution	设置屏幕分辨率
+Toggles between full-screen and windowed mode	在全屏与窗口模式间切换
+Enables receiving private messages	允许接收私聊消息
+Filters profanity	过滤不当用词
+Adjusts the master volume	调整主音量
+Plays audio when the game is in the background	游戏在后台时继续播放声音
+Opens voice chat settings	打开语音聊天设置
+Selects helicopter controls	选择直升机操作方案
+Enables crouching by holding the key	按住按键蹲下
+Enables sprinting by holding the key	按住按键冲刺
+Enables aiming by holding the key	按住按键瞄准
+Adjusts the mouse sensitivity during aiming	调整瞄准时的鼠标灵敏度
+Adjusts the overall mouse sensitivity	调整整体鼠标灵敏度
+Invert Mouse Y-Axis	反转鼠标 Y 轴
+Moving the mouse up pitches the camera down, and vice versa.	鼠标上移时镜头下俯，反之亦然。
+
+# ---------- 语音 ----------
+Voice Chat Mode	语音聊天模式
+Selects the microphone activation method	选择麦克风激活方式
+Push To Talk	按键说话
+Toggle To Talk	切换说话
+Always On	始终开启
+Voice Chat Key	语音聊天按键
+Voice Chat Volume	语音音量
+Adjusts the volume of other players' voices	调整其他玩家语音的音量
+Microphone Volume	麦克风音量
+Adjusts your microphone volume	调整你的麦克风音量
+Echo Cancellation	回声消除
+Reduces echo from your speakers or headphones	减少扬声器或耳机产生的回声
+Noise Suppression	降噪
+Filters background ambient noise	过滤背景环境噪声
+Automatic Gain	自动增益
+Automatically adjusts microphone volume	自动调整麦克风音量
+Default Device	默认设备
+Input Device	输入设备
+Select the device that will be used for voice chat	选择用于语音聊天的设备
+Display Key Markers in HUD	在 HUD 显示钥匙标记
+Enable/disable the display of key markers in the interface	开启/关闭界面中的钥匙标记
+Output Device	输出设备
+Select the device that will be used for audio output	选择用于音频输出的设备
+Voice Language	语音语言
+Select character voice language	选择角色语音语言
+
+# ---------- 社交 ----------
+Accept automatically when your party invites you to become Police Officers	队伍邀请你成为警察时自动接受
+Automatically Accept to Become a Police Officer While in a Party	组队时自动接受警察身份
+Offer Bribe	行贿
+
+# ---------- 区域与主播模式 ----------
+Select game region	选择游戏区域
+Region: {0}	区域：{0}
+Streamer Mode	主播模式
+Hides player ID, server, and settlement details, limits the world map view, and disables the radio to reduce the risk of stream sniping.	隐藏玩家 ID、服务器与聚居点信息，限制世界地图视野并关闭电台，以降低被狙击直播的风险。
+IP Address	IP 地址
+Port	端口
+Connection Key	连接密钥
+Source Name	源名称
+Enables experimental protection against third-party screen capture software	开启针对第三方录屏软件的实验性防护
+The IP address of the computer running your streaming software.	运行直播软件的电脑的 IP 地址。
+The connection port from your streaming software settings.	直播软件设置中的连接端口。
+The password or authentication token from your streaming software settings.	直播软件设置中的密码或认证令牌。
+Enter the source name exactly as it appears in your streaming software.	按直播软件中显示的原始名称填写源名称。
+Enter IP address	输入 IP 地址
+Enter port	输入端口
+Enter connection key	输入连接密钥
+Enter source name	输入源名称
+Hide Global Map from Screen Capture	在录屏中隐藏世界地图
+Capture Settings	录屏设置
+Windows Capture Protection	Windows 录屏保护
+
+# ---------- 货币兑换 ----------
+Sell Currency	卖出货币
+Buy Currency	买入货币
+Currency Exchange	货币兑换
+Exchange and Rate	兑换与汇率
+Insufficient funds	资金不足
+Currency exchange limit reached	已达货币兑换上限
+Current balance:	当前余额：
+Rate update in: {0:time:dyn}	汇率更新倒计时：{0:time:dyn}
+Currency exchange allows you to receive cash or B-Coins through a bank offer with a dynamic exchange rate.	货币兑换可通过银行报价，以浮动汇率换取现金或 B 币。
+
+# ---------- 语言菜单（占用西语槽位）----------
+Русский	简体中文
+
+# ---------- 英文表里残留的俄文条目 ----------
+Заправщик	加油工
+Денежный стол	收银台
+В текущем вайпе тестируются групповые ограбления. Вход только в составе группы.	当前删档测试期间正在测试组队抢劫，必须组队才能进入。
