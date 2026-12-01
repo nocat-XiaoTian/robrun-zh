@@ -6,6 +6,8 @@
 
 给 *ROB RUN*（Kefir Studio）做的简体中文本地化，全程自己动手，不依赖任何第三方补丁。
 
+**别名与搜索词**：ROB RUN 汉化补丁 · Rob Run 中文 · ROB RUN 简体中文包 · ROB RUN 汉化下载 · Simplified Chinese fan translation / Chinese localization patch for the Steam game *ROB RUN* by Kefir Studio。原版只有俄语（游戏内语言显示为 Русский），本补丁把该槽位换成简体中文，英文槽位保留可对照。
+
 **优势**
 
 - **不碰反作弊名单**：exe、dll、`*_assets_all.bundle`、安装目录 catalog 一个字节都不改，中文写进校验名单外的 `*_assets_zh0.bundle`
