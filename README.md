@@ -79,7 +79,7 @@ AntiCheatViolationError { Code = AntiCheatViolation,
 | **蓝奏云**（国内推荐，免登录不限速） | https://xiaotian714.lanzoue.com/b01jtlh3eb | 提取码 **`7144`** |
 | GitHub Releases | [Releases](../../releases) | 直连可用时优先 |
 
-两个地址放的是同一个包（`RobRun-ZH-v1.0.zip`，约 13 MB），下哪个都行；蓝奏云打不开时再走 GitHub。
+两个地址放的是同一个包（文件名带版本号，约 13 MB），下哪个都行；蓝奏云打不开时再走 GitHub。蓝奏云是固定文件夹，新版直接覆盖在里面，地址和提取码长期有效。
 
 ## 安装方式（完全自包含，不依赖任何第三方补丁）
 
